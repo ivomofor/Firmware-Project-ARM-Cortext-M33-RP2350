@@ -1,0 +1,12 @@
+# CLion
+.idea/
+
+# CMake build directories
+build/
+cmake-build-*/
+
+# Generated firmware files
+*.elf
+*.uf2
+*.bin
+*.hex
